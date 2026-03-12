@@ -2,6 +2,11 @@
 
 Chisel uses Pymel to work properly
 
+## Requirements
+* Maya 2024+
+* Python 3.10.8
+* Pymel 11.5.051.5.00
+
 ## Pymel
 Installing Pymel:
 - Open CMD.
