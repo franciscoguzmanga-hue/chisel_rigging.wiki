@@ -15,7 +15,7 @@ If the auto-rig is a hammer that builds the frame, Chisel is the sculpting tool 
 * Python 3.10.8
 * Pymel 11.5.051.5.00
 
-### Installing Pymel
+## Installing Pymel
 - Open CMD.
 - Go to maya python source: `C:\Program Files\Autodesk\Maya202X\bin\` or find the folder that contains `mayapy.exe`
 - Execute: `mayapy -m pip install pymel`
@@ -23,7 +23,7 @@ If the auto-rig is a hammer that builds the frame, Chisel is the sculpting tool 
 
 _Reference: [Autodesk Documentation](https://help.autodesk.com/view/MAYAUL/2025/ENU/?guid=GUID-2AA5EFCE-53B1-46A0-8E43-4CD0B2C72FB4)_
 
-### Installing Chisel
+## Installing Chisel
 1. Copy the content inside Maya Document's folder: 
 `C:\Users\[USER]\Documents\maya\2024\scripts`
 2. Run:
