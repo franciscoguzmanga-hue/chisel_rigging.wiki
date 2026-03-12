@@ -9,4 +9,4 @@ If the auto-rig is a hammer that builds the frame, Chisel is the sculpting tool 
 * **Contextual Efficiency:** Keeping the most important and frequently used functions within immediate reach.
 * **Minimal Friction:** Executing complex, multi-step rigging actions with as few clicks as possible.
 
-## Quick start
+# Quick start
