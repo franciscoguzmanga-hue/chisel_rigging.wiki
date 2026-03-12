@@ -25,7 +25,7 @@ _Reference: [Autodesk Documentation](https://help.autodesk.com/view/MAYAUL/2025/
 
 ## Installing Chisel
 1. Copy the content inside Maya Document's folder: 
-`C:\Users\[USER]\Documents\maya\2024\scripts`
+`C:\Users\[USER]\Documents\maya\202X\scripts`
 2. Run:
 ```
 import chisel_rigging as chisel
