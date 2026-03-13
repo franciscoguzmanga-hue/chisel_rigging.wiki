@@ -49,6 +49,39 @@
 
 ## Controls Tab
 
+### Control Creation
+Creates controls replicating the selected hierarchy if possible.
+
+#### Creation Setup:     
+<img width="248" height="102" alt="image" src="https://github.com/user-attachments/assets/db7d7e65-8e2a-4c11-87bc-6ad982affa69" />
+
+- **Orientation**: Indicates where the control will point in relation to the reference object.
+- **Connect** _(Optional)_: Determines whether the control will be created with a connection to the reference object.
+  - Direct: Direct connection in all channels.
+  - Constraint: Parent and Scale constraint.
+- **Zero Out** _(Optional)_: Creates zero out groups, with the control creation.
+
+#### Control Shapes
+<img width="248" height="187" alt="image" src="https://github.com/user-attachments/assets/1c32a509-0e78-4d90-b9ec-4d5bd2be4f6b" />
+
+- Pick one of the shapes to create the control.
+
+#### Special Shapes
+- Text
+<img width="238" height="48" alt="image" src="https://github.com/user-attachments/assets/31ce8729-60b8-48a6-a371-46d4593ac3ab" />
+
+- Fill the Text Box, then press the icon TXT to create a control with it's text on it.
+
+
+<img width="267" height="33" alt="image" src="https://github.com/user-attachments/assets/e4933a06-c7f8-449f-bae1-36c22ef1c157" />
+
+- Reset every attribute channel in selection to it's default values.
+
+#### WALALA
+
+### Control Edit
+
+
 ## Components Tab
 
 ## Surgery Tab
