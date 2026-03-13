@@ -284,5 +284,14 @@ https://github.com/user-attachments/assets/4b281f47-ca33-4941-8428-4a938fa9e5a7
 
 
 ## Filters
+|  | <img width="272" height="103" alt="image" src="https://github.com/user-attachments/assets/6fa3065e-09fd-484f-bae3-ab2e3185e159" /> |
+| - | - |
+| ☑️ Filter |  Only keep selected type. |
+| ☑️ Filter out | Take type out of selection. |
+| Joint <br/> Locator <br/> Mesh <br/> Nurbs | Filter types.
+| Leaf | Filter type for Nodes with no descendants.
+
+
+
 
 # Sugested workflow
