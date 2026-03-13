@@ -1,75 +1,70 @@
 # User Interface
 ## Edit Tab
-### Cleanup
-<img width="268" height="51" alt="image" src="https://github.com/user-attachments/assets/2fc1179f-b900-417b-a92f-09234d747f9a" />
+<img width="292" height="682" alt="image" src="https://github.com/user-attachments/assets/7db2ea27-5ef7-4dcc-b6f2-bfab200d51b3" />
 
-1. Select objects on viewport to Freeze transformations or Clean history.     
-✅ Safe. Only works on selection. If no selection is done, nothing will be done.
+### Cleanup
+
+|  |  <img width="268" height="51" alt="image" src="https://github.com/user-attachments/assets/2fc1179f-b900-417b-a92f-09234d747f9a" /> |
+| - | - |
+| Freeze | 🦺  Safe. Only works on selection. If no selection is done, nothing will be done.
+| Clean History | 🦺  Safe. Only works on selection. If no selection is done, nothing will be done.
+
 
 ***
 ### Alignment
-<img width="267" height="82" alt="image" src="https://github.com/user-attachments/assets/670cdabe-ae22-46ba-a9ab-82eab85cc694" />
-
-1. Select first the reference `Object` (Transform, Mesh or Nurb Surface).
-2. Then select every target `object's transform`.
-
-- **Align Transform:** Align position and rotation of the targets with the reference object.
-- **Move to Surface:** Move the targets to the closest point of the selected Mesh or Nurb Surface.
-- **Orient to Surface**: Orient the targets to the normal of the closest point of the selected Mesh or Nurbs Surface.
+|  | Selection |  <img width="267" height="82" alt="image" src="https://github.com/user-attachments/assets/670cdabe-ae22-46ba-a9ab-82eab85cc694" /> |
+|- | -| - |
+| **Align Transform** | Reference Object + Target Objects | Align position and rotation of the targets with the reference object. |
+| **Move to Surface** | Reference Surface + Target Objects| Move the targets to the closest point of the selected Mesh or Nurb Surface. |
+| **Orient to Surface**| Reference Surface + Target Objects | Orient the targets to the normal of the closest point of the selected Mesh or Nurbs  Surface. |
 
 ***
 ### Creation
-<img width="267" height="101" alt="image" src="https://github.com/user-attachments/assets/671872f4-89f0-4e0b-832a-bdd0d8279203" />
-
-1. Select Creation mode.
-   - _Selection:_ The creation will be in the exact position of each element in selection.
-   - _Center:_ The creation will be at the center of the selection. 
-
-2. Select first the reference `Object` (Transform, vertex, CVs).
-3. Press one of the options to create: **Locator, Joint, Group.**
+|  |  <img width="267" height="101" alt="image" src="https://github.com/user-attachments/assets/671872f4-89f0-4e0b-832a-bdd0d8279203" /> |
+| - | - |
+|Creation mode | - _Selection:_ The creation will be in the exact position of each element in selection. <br/>- _Center:_ The creation will be at the center of the selection.  |
+| Selection | Select the reference `Object` (Transform, vertex, CVs).
+| Create | Press one of the options to create: **Locator, Joint, Group.**
 
 ***
 ### Hierarchy
-<img width="267" height="51" alt="image" src="https://github.com/user-attachments/assets/a417d211-82e4-4ab8-b23c-ff5633ae1e66" />  
 
-1. Select `Objects` in order to build hierarchy. The first selected `Object` will be the root of the chain.
-2. Press **Build Hierarchy** button.
+|  |  <img width="267" height="51" alt="image" src="https://github.com/user-attachments/assets/a417d211-82e4-4ab8-b23c-ff5633ae1e66" />  |
+| - | - |
+| Summary | 1. Select `Objects` in order to build hierarchy. The first selected `Object` will be the root of the chain. <br/> 2. Press **Build Hierarchy** button. |
 
 ***
 ### Zero Out
-<img width="267" height="61" alt="image" src="https://github.com/user-attachments/assets/fe883b6d-3131-40ae-ab1e-8353700b5ecd" />
-
-1. Zero Out Selection: Create a group to zero out selection transformations, preserving hierarchy.
-2. Groups:
-   - Root: Creates a group called root to zero out.
-   - Offset: Creates a group called offset to zero out.
-   - When both are selected, it creates both, with offset inside root.
-3. Move Offset: Move the offset of the current selection to zero out. Useful for adjusments of already created offsets.
+|  |  <img width="267" height="61" alt="image" src="https://github.com/user-attachments/assets/fe883b6d-3131-40ae-ab1e-8353700b5ecd" /> | 
+| - | - |
+| Zero Out | Create a group to zero out selection transformations, preserving hierarchy.
+| Groups | ☑️ **Root:** Creates a group called root to zero out. <br/> ☑️ **Offset:** Creates a group called offset to zero out. <br/> 🟢  When both are selected, it creates both, with offset inside root.
+|Move Offset | Move the offset of the current selection to zero out. <br/>Useful for adjusments of already created offsets.
 
 
 ## Controls Tab
+<img width="603" height="683" alt="image" src="https://github.com/user-attachments/assets/6cfc3c37-8c2d-438b-a7f6-cd4c0421c23a" />
 
 ### Control Creation
-![maya_2NtQB0UHsY](https://github.com/user-attachments/assets/b07dfe96-03a7-4f03-be94-0a2d92d217b2)
 
-Creates controls replicating the selected hierarchy if possible.
-***
 #### Creation Setup     
-<img width="248" height="102" alt="image" src="https://github.com/user-attachments/assets/db7d7e65-8e2a-4c11-87bc-6ad982affa69" />
+|  | Picture | Explanation |
+| - | - | - | 
+|**Orientation** | <img width="246" height="30" alt="image" src="https://github.com/user-attachments/assets/6e4ce1a4-ec45-4eba-8fe7-aa063e356559" /> |  Indicates where the control will point in relation to the reference object.
+|**Connect** _(Optional)_| <img width="247" height="31" alt="image" src="https://github.com/user-attachments/assets/34ed7128-737d-42dc-b431-0f3079395151" /> | Determines whether the control will be created with a connection to the reference object. <br/> - **Constraint:** Parent and Scale constraint. <br/> - **Direct:** Direct connection in all channels. |
+| **Zero Out** _(Optional)_ | <img width="247" height="30" alt="image" src="https://github.com/user-attachments/assets/41a4f7bb-c640-4a0e-af29-d306cc7f47ae" /> | Creates zero out groups, with the control creation.
 
-- **Orientation**: Indicates where the control will point in relation to the reference object.
-- **Connect** _(Optional)_: Determines whether the control will be created with a connection to the reference object.
-  - Direct: Direct connection in all channels.
-  - Constraint: Parent and Scale constraint.
-- **Zero Out** _(Optional)_: Creates zero out groups, with the control creation.
 ***
 #### Control Shapes
-<img width="248" height="187" alt="image" src="https://github.com/user-attachments/assets/1c32a509-0e78-4d90-b9ec-4d5bd2be4f6b" />
+![maya_2NtQB0UHsY](https://github.com/user-attachments/assets/b07dfe96-03a7-4f03-be94-0a2d92d217b2)
 
-- Pick one of the shapes to create the control.
+|  | Explanation |
+| - | - |
+| <img width="248" height="187" alt="image" src="https://github.com/user-attachments/assets/1c32a509-0e78-4d90-b9ec-4d5bd2be4f6b" /> | -Select every reference object <br/> - Pick one of the shapes to create the control.  <br/>  - Creates controls replicating the selected hierarchy if possible.
+
 ***
 #### Special Shapes
-| Name | Picture | function |
+| Name | Picture | Explanation|
 | -------- | -------- | -------- |
 | Text    | <img width="238" height="48" alt="image" src="https://github.com/user-attachments/assets/31ce8729-60b8-48a6-a371-46d4593ac3ab" /> | Fill the Text Box, then press the icon TXT to create a control with it's text on it.|
 | Slider    | <img width="49" height="48" alt="image" src="https://github.com/user-attachments/assets/1ba25c59-33fc-477f-91ff-0f9f9527d2d2" />| Value ranges from 0 to 1.|
@@ -79,9 +74,7 @@ Creates controls replicating the selected hierarchy if possible.
 
 ### Control Edit
 #### Shape Edit
-<img width="243" height="62" alt="image" src="https://github.com/user-attachments/assets/dc505d20-7962-4cc9-98e9-cc3efdc0be66" />
-
-| Button | Selection | Function |
+|  | Selection | <img width="243" height="62" alt="image" src="https://github.com/user-attachments/assets/dc505d20-7962-4cc9-98e9-cc3efdc0be66" /> |
 | - | - | - |
 | Replace | New Shape + Old Shape | Replace old shape with a new one.
 | Combine | New Shape + Old Shape | Combine old shape with new one.
@@ -90,31 +83,30 @@ Creates controls replicating the selected hierarchy if possible.
 | Mirror | Select shapes | Creates a clean copy of selected control on the other side of X axis.
 ***
 #### Shape Resize
-<img width="244" height="32" alt="image" src="https://github.com/user-attachments/assets/904838c9-22b1-45c5-bb33-2fdbc04970ea" />
-
-- Change the control size.
+|  | <img width="244" height="32" alt="image" src="https://github.com/user-attachments/assets/904838c9-22b1-45c5-bb33-2fdbc04970ea" /> |
+| - | - |
+| Summary | Change the control size.
 ***
 #### Shape Thickness
 ![maya_gTS9kaFWZc](https://github.com/user-attachments/assets/bb9fcc9b-07f8-4fac-8f58-da2a086bd646)
-
-- Change line thickness.
 
 #### Shape Color
 <img width="1117" height="465" alt="image" src="https://github.com/user-attachments/assets/e666f19a-beb9-4375-8257-02c6d40f3d0f" />
 
 ***
 ### Reset Attributes
-<img width="267" height="33" alt="image" src="https://github.com/user-attachments/assets/e4933a06-c7f8-449f-bae1-36c22ef1c157" />
-
-- Reset every attribute channel in selection to it's default values.
+|  | <img width="267" height="33" alt="image" src="https://github.com/user-attachments/assets/e4933a06-c7f8-449f-bae1-36c22ef1c157" /> | 
+| - | - |
+| Summary | Reset every attribute channel in selection to it's default values.
 
 ## Components Tab
+<img width="921" height="683" alt="image" src="https://github.com/user-attachments/assets/5989bbfa-ac98-40f8-bb37-033ca96ace82" />
 
 ### Helpers
-<img width="253" height="162" alt="image" src="https://github.com/user-attachments/assets/e0e24a3c-63f3-42d4-a959-422bf34c1662" />
-
-| Button | Selection | Function |
+|  | Selection | <img width="617" height="281" alt="image" src="https://github.com/user-attachments/assets/fa54431d-d5fd-4b9d-b73b-ca19252eb223" /> |
 | - | - | - |
+| Summary | | Helpers are locators into sphere shape that works to visualize volumes and find easiy the center for a pivot without worrying about the hierarchy created by the auto-rig.
+|  |  | 
 | Create | transform nodes | Create a sphere locator on the position of selection.
 | Obj > Temp | Chisel Locator or `template_group` or Nothing | Moves objects to the position of the selected locators created by Chisel.
 | Temp > Obj | Chisel Locator or `template_group` or Nothing| Moves locators created by Chisel to the position of the original objects.
@@ -206,6 +198,8 @@ https://github.com/user-attachments/assets/4b281f47-ca33-4941-8428-4a938fa9e5a7
 
 
 ## Surgery Tab
+<img width="599" height="680" alt="image" src="https://github.com/user-attachments/assets/fe9c8d2e-f6d9-4f5b-ba1d-13982f8524e0" />
+
 
 ### Deformers
 <img width="291" height="397" alt="image" src="https://github.com/user-attachments/assets/c74d88ab-5630-4380-91d9-808f60c04158" />
