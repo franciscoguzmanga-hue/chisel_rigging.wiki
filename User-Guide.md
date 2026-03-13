@@ -116,8 +116,8 @@ Creates controls replicating the selected hierarchy if possible.
 | Button | Selection | Function |
 | - | - | - |
 | Create | transform nodes | Create a sphere locator on the position of selection.
-| Obj > Temp | Chisel Locator or `template_group` | Moves objects to the position of the selected locators created by Chisel.
-| Temp > Obj | Chisel Locator or `template_group` | Moves locators created by Chisel to the position of the original objects.
+| Obj > Temp | Chisel Locator or `template_group` or Nothing | Moves objects to the position of the selected locators created by Chisel.
+| Temp > Obj | Chisel Locator or `template_group` or Nothing| Moves locators created by Chisel to the position of the original objects.
 | To mid | Master A + Master B + Slave | Creates an offset over Slave and constrain it to the mid point between masters.
 | Aim to | Master + Slave | Slave will aim with X axis to Master and it's up vector will be Master's Z axis.
 
@@ -133,11 +133,36 @@ https://github.com/user-attachments/assets/dfe5d2a0-a19d-4ec3-a93c-e95289d2dcfa
 ***
 ### Quick Setups
 #### Attribute
+<img width="253" height="67" alt="image" src="https://github.com/user-attachments/assets/17829643-2a40-4801-9406-06b923741ce3" />
 
+| Button | Selection | Fuction |
+|- | - | - |
+| << | Attributes from the Channel Box + any objects. | Pick attributes.
+| Proxy Attr | Any object from the viewport | Creates an instanced attribute from the picked attributes into the selected objects.
+| Set Default | None | Change the default value of the picked attributes to the current value.
 
+https://github.com/user-attachments/assets/bccc193f-feca-4a49-aa08-880984ba66ff
+
+***
+#### Mesh
+<img width="253" height="127" alt="image" src="https://github.com/user-attachments/assets/9bd07ada-47e8-42b0-aad6-afbd79fe7ab5" />
+
+|   | B |
+| - | - | 
+| Source | Mesh, Nurb Surface or Components (Vertex, CVs).
+| << | Pick source mesh or components.
+| Skin | Copy skin from Source mesh or vertex. Optional: Add influences or bind skin when at copy.
+|  Rivet | Creates a Rivet and stick selected transform to closest point to Nurbs Surface or Mesh. Optional: Enable orbital to create a follicle that follows the selected transform.
+| SS | Creates a Squash & Stretch system on selection. Optional: Add a name for the module before creation.
+
+https://github.com/user-attachments/assets/1ddb0a3a-b136-4942-bfb0-06926bfe39e8
+
+https://github.com/user-attachments/assets/41cb36d4-e66f-447c-b37a-de99013c518d
 
 
 ## Surgery Tab
+
+
 
 ## Filters
 
