@@ -53,7 +53,7 @@
 ![maya_2NtQB0UHsY](https://github.com/user-attachments/assets/b07dfe96-03a7-4f03-be94-0a2d92d217b2)
 
 Creates controls replicating the selected hierarchy if possible.
-
+***
 #### Creation Setup     
 <img width="248" height="102" alt="image" src="https://github.com/user-attachments/assets/db7d7e65-8e2a-4c11-87bc-6ad982affa69" />
 
@@ -62,12 +62,12 @@ Creates controls replicating the selected hierarchy if possible.
   - Direct: Direct connection in all channels.
   - Constraint: Parent and Scale constraint.
 - **Zero Out** _(Optional)_: Creates zero out groups, with the control creation.
-
+***
 #### Control Shapes
 <img width="248" height="187" alt="image" src="https://github.com/user-attachments/assets/1c32a509-0e78-4d90-b9ec-4d5bd2be4f6b" />
 
 - Pick one of the shapes to create the control.
-
+***
 #### Special Shapes
 | Name | Picture | function |
 | -------- | -------- | -------- |
@@ -88,12 +88,12 @@ Creates controls replicating the selected hierarchy if possible.
 | Swap | New Shape + Old shapes | Replace shapes in batch.
 | Copy | Select shapes | Create a clean copy of selected control.
 | Mirror | Select shapes | Creates a clean copy of selected control on the other side of X axis.
-
+***
 #### Shape Resize
 <img width="244" height="32" alt="image" src="https://github.com/user-attachments/assets/904838c9-22b1-45c5-bb33-2fdbc04970ea" />
 
 - Change the control size.
-
+***
 #### Shape Thickness
 ![maya_gTS9kaFWZc](https://github.com/user-attachments/assets/bb9fcc9b-07f8-4fac-8f58-da2a086bd646)
 
@@ -102,13 +102,40 @@ Creates controls replicating the selected hierarchy if possible.
 #### Shape Color
 <img width="1117" height="465" alt="image" src="https://github.com/user-attachments/assets/e666f19a-beb9-4375-8257-02c6d40f3d0f" />
 
-
+***
 ### Reset Attributes
 <img width="267" height="33" alt="image" src="https://github.com/user-attachments/assets/e4933a06-c7f8-449f-bae1-36c22ef1c157" />
 
 - Reset every attribute channel in selection to it's default values.
 
 ## Components Tab
+
+### Helpers
+<img width="253" height="162" alt="image" src="https://github.com/user-attachments/assets/e0e24a3c-63f3-42d4-a959-422bf34c1662" />
+
+| Button | Selection | Function |
+| - | - | - |
+| Create | transform nodes | Create a sphere locator on the position of selection.
+| Obj > Temp | Chisel Locator or `template_group` | Moves objects to the position of the selected locators created by Chisel.
+| Temp > Obj | Chisel Locator or `template_group` | Moves locators created by Chisel to the position of the original objects.
+| To mid | Master A + Master B + Slave | Creates an offset over Slave and constrain it to the mid point between masters.
+| Aim to | Master + Slave | Slave will aim with X axis to Master and it's up vector will be Master's Z axis.
+
+Helpers are designed to interact with the auto-rig's templates for:
+- `Axis reference` to visualize center and rotation volume to adjust the joint's positions.
+- `Move helper` to skip the auto-rig template hierarchy when it exists.
+- `Pivot backup` when the auto-rig breaks and we have to start over.
+
+This allow to do less iterations around pivot positions and saves the day when things go wrong and the clock it ticking.
+
+https://github.com/user-attachments/assets/dfe5d2a0-a19d-4ec3-a93c-e95289d2dcfa
+
+***
+### Quick Setups
+#### Attribute
+
+
+
 
 ## Surgery Tab
 
