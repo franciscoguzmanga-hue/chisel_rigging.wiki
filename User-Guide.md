@@ -50,6 +50,8 @@
 ## Controls Tab
 
 ### Control Creation
+![maya_2NtQB0UHsY](https://github.com/user-attachments/assets/b07dfe96-03a7-4f03-be94-0a2d92d217b2)
+
 Creates controls replicating the selected hierarchy if possible.
 
 #### Creation Setup     
@@ -73,10 +75,7 @@ Creates controls replicating the selected hierarchy if possible.
 | Slider    | <img width="49" height="48" alt="image" src="https://github.com/user-attachments/assets/1ba25c59-33fc-477f-91ff-0f9f9527d2d2" />| Value ranges from 0 to 1.|
 | Osipa    | <img width="48" height="48" alt="image" src="https://github.com/user-attachments/assets/dd5e763b-d15c-4950-b243-9b03f9e6843d" /> | Values ranges from -1 to 1.
 
-### Reset Attributes
-<img width="267" height="33" alt="image" src="https://github.com/user-attachments/assets/e4933a06-c7f8-449f-bae1-36c22ef1c157" />
 
-- Reset every attribute channel in selection to it's default values.
 
 ### Control Edit
 #### Shape Edit
@@ -89,6 +88,25 @@ Creates controls replicating the selected hierarchy if possible.
 | Swap | New Shape + Old shapes | Replace shapes in batch.
 | Copy | Select shapes | Create a clean copy of selected control.
 | Mirror | Select shapes | Creates a clean copy of selected control on the other side of X axis.
+
+#### Shape Resize
+<img width="244" height="32" alt="image" src="https://github.com/user-attachments/assets/904838c9-22b1-45c5-bb33-2fdbc04970ea" />
+
+- Change the control size.
+
+#### Shape Thickness
+![maya_gTS9kaFWZc](https://github.com/user-attachments/assets/bb9fcc9b-07f8-4fac-8f58-da2a086bd646)
+
+- Change line thickness.
+
+#### Shape Color
+<img width="1117" height="465" alt="image" src="https://github.com/user-attachments/assets/e666f19a-beb9-4375-8257-02c6d40f3d0f" />
+
+
+### Reset Attributes
+<img width="267" height="33" alt="image" src="https://github.com/user-attachments/assets/e4933a06-c7f8-449f-bae1-36c22ef1c157" />
+
+- Reset every attribute channel in selection to it's default values.
 
 ## Components Tab
 
