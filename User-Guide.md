@@ -174,6 +174,34 @@ Creates a direct connection between nodes.
 | V | Connects visibility attribute.
 | C | Connects every User Defined attribute (curl, roll, etc).
 
+### Ribbon
+<img width="257" height="253" alt="image" src="https://github.com/user-attachments/assets/68962c58-a943-4fa0-a1b4-0431d63acf29" />
+
+#### Surface Creation
+
+| Summary | Creates a NURBS surface from a selection of transformation nodes. We recommend using a chain of joints as a reference, as it is easier to visualize alongside its orientation axes.
+|-|-|
+| Up Axis | Inidicates where the normal of the surface will aim.
+| Width | Width of the final surface.
+| Spans | How many Spans will the surface have.
+| Create / Rebuild | If selection is a Nurb Surface, it will rebuild it with the Spans number.
+| Create / Rebuild | If selection is a chain of transforms, it will create a surface along it.
+
+#### Ribbon System
+
+| Summary | Creates a Ribbon System. By default, the system will create a control and a skin joint by each isoparm.
+|- | - |
+| Module Name | Optional: Name of the module. If empty, the module will be named after the selected surface.
+| # Span Joints | Amount of skinning joints between each control.
+| Create | Build module.
+
+**Pro tips:**     
+✅ You could select a Joint chain and under _Ribbon_ press `Create`. This will create the nurb surface automatically with the setup in _Surface Creation_.     
+✅ The system has a `proxy_skin` object to copy the skin from in case the render mesh result to be too complex.     
+✅ The system is created with a `Selection Set`. There you have easy access to the Controls, Deformers and `proxy_skin` for easy access.     
+
+https://github.com/user-attachments/assets/4b281f47-ca33-4941-8428-4a938fa9e5a7
+
 
 ## Surgery Tab
 
