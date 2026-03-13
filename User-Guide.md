@@ -1,5 +1,51 @@
 # User Interface
 ## Edit Tab
+### Cleanup
+<img width="268" height="51" alt="image" src="https://github.com/user-attachments/assets/2fc1179f-b900-417b-a92f-09234d747f9a" />
+
+1. Select objects on viewport to Freeze transformations or Clean history.     
+✅ Safe. Only works on selection. If no selection is done, nothing will be done.
+
+***
+### Alignment
+<img width="267" height="82" alt="image" src="https://github.com/user-attachments/assets/670cdabe-ae22-46ba-a9ab-82eab85cc694" />
+
+1. Select first the reference `Object` (Transform, Mesh or Nurb Surface).
+2. Then select every target `object's transform`.
+
+- **Align Transform:** Align position and rotation of the targets with the reference object.
+- **Move to Surface:** Move the targets to the closest point of the selected Mesh or Nurb Surface.
+- **Orient to Surface**: Orient the targets to the normal of the closest point of the selected Mesh or Nurbs Surface.
+
+***
+### Creation
+<img width="267" height="101" alt="image" src="https://github.com/user-attachments/assets/671872f4-89f0-4e0b-832a-bdd0d8279203" />
+
+1. Select Creation mode.
+   - _Selection:_ The creation will be in the exact position of each element in selection.
+   - _Center:_ The creation will be at the center of the selection. 
+
+2. Select first the reference `Object` (Transform, vertex, CVs).
+3. Press one of the options to create: **Locator, Joint, Group.**
+
+***
+### Hierarchy
+<img width="267" height="51" alt="image" src="https://github.com/user-attachments/assets/a417d211-82e4-4ab8-b23c-ff5633ae1e66" />  
+
+1. Select `Objects` in order to build hierarchy. The first selected `Object` will be the root of the chain.
+2. Press **Build Hierarchy** button.
+
+***
+### Zero Out
+<img width="267" height="61" alt="image" src="https://github.com/user-attachments/assets/fe883b6d-3131-40ae-ab1e-8353700b5ecd" />
+
+1. Zero Out Selection: Create a group to zero out selection transformations, preserving hierarchy.
+2. Groups:
+   - Root: Creates a group called root to zero out.
+   - Offset: Creates a group called offset to zero out.
+   - When both are selected, it creates both, with offset inside root.
+3. Move Offset: Move the offset of the current selection to zero out. Useful for adjusments of already created offsets.
+
 
 ## Controls Tab
 
