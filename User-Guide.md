@@ -159,6 +159,21 @@ https://github.com/user-attachments/assets/1ddb0a3a-b136-4942-bfb0-06926bfe39e8
 
 https://github.com/user-attachments/assets/41cb36d4-e66f-447c-b37a-de99013c518d
 
+***
+#### Connect
+<img width="252" height="32" alt="image" src="https://github.com/user-attachments/assets/debc6287-ca4c-4598-acc6-37cadbd9660a" />
+
+Creates a direct connection between nodes.
+
+| Button | Function |
+| - | - |
+| All | Connects every keyable attribute.
+| T | Connects translate attribute.
+| R | Connects rotation attribute.
+| S | Connects scale attribute.
+| V | Connects visibility attribute.
+| C | Connects every User Defined attribute (curl, roll, etc).
+
 
 ## Surgery Tab
 
