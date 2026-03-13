@@ -74,9 +74,10 @@ Ribbon Benchkmark:
 # Core Interface
 <img width="1247" height="683" alt="image" src="https://github.com/user-attachments/assets/018f8882-1e37-4fc0-92a2-3331cc72a453" />
 
-
-1. **Edit:** Utility belt for object creation, heararchy cleanup and alignment.
-2. **Controls:** Control shapes management, mirroring, sizes, automated connections and offset on creation.
-3. **Components:** Complex node-network generators (Ribbons, Rivets, Squash & Stretch).
-4. **Surgery:** The diagnostic hub and forensic tools for debugging and auditing existing rigs.
-5. **Filters (footer):** Selection power-tools to isolate or filter out Joints, Locators, Meshes, Nurbs Curver or leaf nodes in hierarchy.
+|  |  |
+| - | - |
+| **Edit** | Utility belt for object creation, heararchy cleanup and alignment.
+| **Controls** | Control shapes management, mirroring, sizes, automated connections and offset on creation.
+| **Components** | Complex node-network generators (Ribbons, Rivets, Squash & Stretch).
+| **Surgery** | The diagnostic hub and forensic tools for debugging and auditing existing rigs.
+| **Filters (footer)** | Selection power-tools to isolate or filter out Joints, Locators, Meshes, Nurbs Curver or leaf nodes in hierarchy.
