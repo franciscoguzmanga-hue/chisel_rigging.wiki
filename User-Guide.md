@@ -52,7 +52,7 @@
 ### Control Creation
 Creates controls replicating the selected hierarchy if possible.
 
-#### Creation Setup:     
+#### Creation Setup     
 <img width="248" height="102" alt="image" src="https://github.com/user-attachments/assets/db7d7e65-8e2a-4c11-87bc-6ad982affa69" />
 
 - **Orientation**: Indicates where the control will point in relation to the reference object.
@@ -67,12 +67,14 @@ Creates controls replicating the selected hierarchy if possible.
 - Pick one of the shapes to create the control.
 
 #### Special Shapes
-- Text
-<img width="238" height="48" alt="image" src="https://github.com/user-attachments/assets/31ce8729-60b8-48a6-a371-46d4593ac3ab" />
+| Name | Picture | function |
+| -------- | -------- | -------- |
+| Text    | <img width="238" height="48" alt="image" src="https://github.com/user-attachments/assets/31ce8729-60b8-48a6-a371-46d4593ac3ab" /> | Fill the Text Box, then press the icon TXT to create a control with it's text on it.|
+| Slider    | <img width="49" height="48" alt="image" src="https://github.com/user-attachments/assets/1ba25c59-33fc-477f-91ff-0f9f9527d2d2" />| Value ranges from 0 to 1.|
+| Osipa    | <img width="48" height="48" alt="image" src="https://github.com/user-attachments/assets/dd5e763b-d15c-4950-b243-9b03f9e6843d" /> | Values ranges from -1 to 1.
 
-- Fill the Text Box, then press the icon TXT to create a control with it's text on it.
 
-
+## Reset Attributes
 <img width="267" height="33" alt="image" src="https://github.com/user-attachments/assets/e4933a06-c7f8-449f-bae1-36c22ef1c157" />
 
 - Reset every attribute channel in selection to it's default values.
