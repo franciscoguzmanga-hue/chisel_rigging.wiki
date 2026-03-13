@@ -291,7 +291,3 @@ https://github.com/user-attachments/assets/4b281f47-ca33-4941-8428-4a938fa9e5a7
 | Joint <br/> Locator <br/> Mesh <br/> Nurbs | Filter types.
 | Leaf | Filter type for Nodes with no descendants.
 
-
-
-
-# Sugested workflow
