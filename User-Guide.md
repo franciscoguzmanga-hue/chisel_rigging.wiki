@@ -121,10 +121,10 @@ Creates controls replicating the selected hierarchy if possible.
 | To mid | Master A + Master B + Slave | Creates an offset over Slave and constrain it to the mid point between masters.
 | Aim to | Master + Slave | Slave will aim with X axis to Master and it's up vector will be Master's Z axis.
 
-Helpers are designed to interact with the auto-rig's templates for:
-- `Axis reference` to visualize center and rotation volume to adjust the joint's positions.
-- `Move helper` to skip the auto-rig template hierarchy when it exists.
-- `Pivot backup` when the auto-rig breaks and we have to start over.
+Helpers are designed to interact with the auto-rig's templates for:     
+✅  `Axis reference` to visualize center and rotation volume to adjust the joint's positions.     
+✅  `Move helper` to skip the auto-rig template hierarchy when it exists.     
+✅  `Pivot backup` when the auto-rig breaks and we have to start over.     
 
 This allow to do less iterations around pivot positions and saves the day when things go wrong and the clock it ticking.
 
@@ -133,10 +133,11 @@ https://github.com/user-attachments/assets/dfe5d2a0-a19d-4ec3-a93c-e95289d2dcfa
 ***
 ### Quick Setups
 #### Attribute
-<img width="253" height="67" alt="image" src="https://github.com/user-attachments/assets/17829643-2a40-4801-9406-06b923741ce3" />
 
-| Button | Selection | Fuction |
+
+|  | Selection | <img width="253" height="67" alt="image" src="https://github.com/user-attachments/assets/17829643-2a40-4801-9406-06b923741ce3" /> | 
 |- | - | - |
+| Summary |  | Accelerate setups related to attributes.
 | << | Attributes from the Channel Box + any objects. | Pick attributes.
 | Proxy Attr | Any object from the viewport | Creates an instanced attribute from the picked attributes into the selected objects.
 | Set Default | None | Change the default value of the picked attributes to the current value.
@@ -145,10 +146,10 @@ https://github.com/user-attachments/assets/bccc193f-feca-4a49-aa08-880984ba66ff
 
 ***
 #### Mesh
-<img width="253" height="127" alt="image" src="https://github.com/user-attachments/assets/9bd07ada-47e8-42b0-aad6-afbd79fe7ab5" />
-
-|   | B |
-| - | - | 
+|   | <img width="253" height="127" alt="image" src="https://github.com/user-attachments/assets/9bd07ada-47e8-42b0-aad6-afbd79fe7ab5" /> |
+| - | - |
+| Summary | System created to simplify the selection of meshes for skin copy and build mesh related modules.
+|  |  | 
 | Source | Mesh, Nurb Surface or Components (Vertex, CVs).
 | << | Pick source mesh or components.
 | Skin | Copy skin from Source mesh or vertex. Optional: Add influences or bind skin when at copy.
@@ -161,12 +162,10 @@ https://github.com/user-attachments/assets/41cb36d4-e66f-447c-b37a-de99013c518d
 
 ***
 #### Connect
-<img width="252" height="32" alt="image" src="https://github.com/user-attachments/assets/debc6287-ca4c-4598-acc6-37cadbd9660a" />
-
-Creates a direct connection between nodes.
-
-| Button | Function |
+|  | <img width="252" height="32" alt="image" src="https://github.com/user-attachments/assets/debc6287-ca4c-4598-acc6-37cadbd9660a" /> |
 | - | - |
+| Summary | Creates a direct connection between nodes.
+|  |  |
 | All | Connects every keyable attribute.
 | T | Connects translate attribute.
 | R | Connects rotation attribute.
@@ -174,13 +173,15 @@ Creates a direct connection between nodes.
 | V | Connects visibility attribute.
 | C | Connects every User Defined attribute (curl, roll, etc).
 
+***
 ### Ribbon
-<img width="257" height="253" alt="image" src="https://github.com/user-attachments/assets/68962c58-a943-4fa0-a1b4-0431d63acf29" />
+<img width="291" height="388" alt="image" src="https://github.com/user-attachments/assets/d6dc1881-cc35-4e2e-ad2b-1edefc2194e4" />
 
 #### Surface Creation
-
-| Summary | Creates a NURBS surface from a selection of transformation nodes. We recommend using a chain of joints as a reference, as it is easier to visualize alongside its orientation axes.
+|  | <img width="258" height="141" alt="image" src="https://github.com/user-attachments/assets/b9c4e2bf-96d6-4889-9570-1fd3d56ef4f4" /> | 
 |-|-|
+| Summary | Creates a NURBS surface from a selection of transformation nodes. We recommend using a chain of joints as a reference, as it is easier to visualize alongside its orientation axes.
+|  |  |
 | Up Axis | Inidicates where the normal of the surface will aim.
 | Width | Width of the final surface.
 | Spans | How many Spans will the surface have.
@@ -188,9 +189,10 @@ Creates a direct connection between nodes.
 | Create / Rebuild | If selection is a chain of transforms, it will create a surface along it.
 
 #### Ribbon System
-
-| Summary | Creates a Ribbon System. By default, the system will create a control and a skin joint by each isoparm.
+|  | <img width="257" height="103" alt="image" src="https://github.com/user-attachments/assets/4ee76d83-5340-4870-a3cb-1b8bbd34b8ce" /> |
 |- | - |
+| Summary | Creates a Ribbon System. By default, the system will create a control and a skin joint by each isoparm.
+|  |  |
 | Module Name | Optional: Name of the module. If empty, the module will be named after the selected surface.
 | # Span Joints | Amount of skinning joints between each control.
 | Create | Build module.
@@ -205,6 +207,86 @@ https://github.com/user-attachments/assets/4b281f47-ca33-4941-8428-4a938fa9e5a7
 
 ## Surgery Tab
 
+### Deformers
+<img width="291" height="397" alt="image" src="https://github.com/user-attachments/assets/c74d88ab-5630-4380-91d9-808f60c04158" />
+
+**Summary:** This section helps to find where things are connected and quickly rename them to trobleshoot and keep them on sight in the node editor.
+
+#### Constraint 
+| | <img width="246" height="61" alt="image" src="https://github.com/user-attachments/assets/6f5ef2f2-07fb-4897-87ac-652cf1b8ce18" />  |
+| - | - |
+| Drivers | Select every Node that is driving the current selection via constraint.
+| Nodes | Select every Constraint node that drives the current selection.
+| Rename | Rename Constraint nodes using selection as reference. Eg: Elbow -> Elbow_parentConstraint.
+
+#### Skinning 
+| | <img width="246" height="61" alt="image" src="https://github.com/user-attachments/assets/299a9dbf-c97e-4eea-9fd3-0e7f231a271a" /> |
+| - | - |
+| Joints | Select every joint involved in the skinning of the mesh, nurb surface or lattice.
+| Nodes | Select every skin cluster node from selection.
+| Rename | Rename skin cluster node using selection as reference. Eg: Body -> Body_skinCluster.
+
+#### BlendShape 
+| | <img width="246" height="61" alt="image" src="https://github.com/user-attachments/assets/56802a51-fa9e-4fea-a360-ea0b57cf5145" />  | 
+| - | - |
+| Targets | Select every target from Blendshape from selection if exists.
+| Nodes | Select every Blendshape node from selection.
+| Rename | Rename Blendshape node using selection as reference. Eg: Face -> Face_blendShape.
+
+#### Connections 
+| | <img width="245" height="32" alt="image" src="https://github.com/user-attachments/assets/ed44d834-dfb5-46ef-ad2a-a28690f9bcb2" /> |
+| - | - |
+| Inputs | Select every input from every object in selection.
+| Outputs | Select every output from every object in selection.
+
+***
+### Others
+<img width="290" height="386" alt="image" src="https://github.com/user-attachments/assets/caa2a5fd-9675-4dc1-8f69-c828c79e4da1" />
+
+***
+#### Axis Visibility
+|    | <img width="246" height="32" alt="image" src="https://github.com/user-attachments/assets/5031795d-529b-405d-87b1-cc127ee7f4d8" /> | 
+| - | - |
+|  |  |
+| Show | Display Axis of selection.
+| Hide | Hide Axis of selection. If nothing is selected, hide every visible axis.
+
+***
+#### Joint
+|   | <img width="246" height="62" alt="image" src="https://github.com/user-attachments/assets/3e8fffa7-8564-43a8-91e0-eb21bb34a834" /> | 
+| - | - |
+| Summary | Manage Joint visibility checking Visibility attribute, Radius, Draw Style and OverrideDisplayType.
+|  |  |
+| Show | Display Joints.
+| Hide | Hide Joints.
+| + | Increase radius by 0.1.
+| - | Decrease radius by 0.1.
+| One | Set joint radius to 1.0
+| Zero | Set Joint radius to 0.0
+
+***
+#### Display Type
+|  | <img width="245" height="72" alt="image" src="https://github.com/user-attachments/assets/465f5789-fdbd-4168-b8c6-8c4319939137" /> |
+| - | - |
+| Summary | Manage display type and selection on viewport. Useful to unlock and diagnose unknown rigs.
+|  |  |
+| Normal | Change to normal display for selection on viewport.
+| Template | Chante to template display. Avoid selection on viewport and give the node some kind of transparency.
+| Reference | Change to reference display. Avoid selection on viewport and node looks normally.
+
+***
+#### Lock Nodes
+|  | <img width="245" height="33" alt="image" src="https://github.com/user-attachments/assets/e2b082d2-c7e5-4c27-9108-9f7490599f66" /> |
+| - | - |
+| Lock | Lock nodes, so can't be deleted or modified.
+| Unlock | Unlock nodes to be modified.
+
+***
+#### Clean Nodes
+|  | <img width="246" height="32" alt="image" src="https://github.com/user-attachments/assets/b814b1ca-d172-4800-9c56-0b63addce624" /> |
+| - | - |
+| Unused | Delete Unused nodes.
+| Unknown | Delete unknown nodes.
 
 
 ## Filters
