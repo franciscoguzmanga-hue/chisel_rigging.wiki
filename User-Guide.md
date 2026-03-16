@@ -1,3 +1,14 @@
+# Workflow
+## Logic
+Increased speed, fewer errors.  
+Most functions are designed to work directly with the viewport selection, prioritizing fast execution over complex tool setup.
+
+## Component structure
+All modules share a standard structure, with related objects prefixed by the module name for easier identification in the outliner. Minor variations may exist to accommodate the unique requirements of each module.
+
+<img width="630" height="227" alt="image" src="https://github.com/user-attachments/assets/82f6b281-0002-46f5-a6b3-b52555d37c0c" />
+
+
 # Edit Tab
 <img width="292" height="682" alt="image" src="https://github.com/user-attachments/assets/7db2ea27-5ef7-4dcc-b6f2-bfab200d51b3" />
 
@@ -290,12 +301,3 @@ https://github.com/user-attachments/assets/4b281f47-ca33-4941-8428-4a938fa9e5a7
 | Joint <br/> Locator <br/> Mesh <br/> Nurbs | Filter types.
 | Leaf | Filter type for Nodes with no descendants.
 
-# Workflow
-## Logic
-Increased speed, fewer errors.
-Most functions are designed to work directly with the viewport selection, prioritizing fast execution over complex tool setup.
-
-## Component structure
-All modules share a standard structure, with related objects prefixed by the module name for easier identification in the outliner. Minor variations may exist to accommodate the unique requirements of each module.
-
-<img width="630" height="227" alt="image" src="https://github.com/user-attachments/assets/82f6b281-0002-46f5-a6b3-b52555d37c0c" />
