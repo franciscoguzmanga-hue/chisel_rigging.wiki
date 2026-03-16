@@ -6,8 +6,20 @@ Most functions are designed to work directly with the viewport selection, priori
 ## Component structure
 All modules share a standard structure, with related objects prefixed by the module name for easier identification in the outliner. Minor variations may exist to accommodate the unique requirements of each module.
 
+
 <img width="630" height="227" alt="image" src="https://github.com/user-attachments/assets/82f6b281-0002-46f5-a6b3-b52555d37c0c" />
 
+> 💡 **Tip:** Every module could be attached to the main rig using it's root group `[NAME]_module.`  
+> 💡 **Tip:** Instead of hunting for joints in the Outliner, use the [NAME]_joint_set to quickly select all influences for a Smooth Bind.
+
+### Hierarchy Breakdown
+`[NAME]_module:` The root group. Attach this to your main rig's global or local transforms.  
+`[NAME]_visible_grp:` Contains animation controls and interactive elements.  
+`[NAME]_hidden_grp:` Houses the internal logic, setup nodes, and static references.  
+`[NAME]_sets:` Organizational containers to speed up your workflow:  
+`  - [NAME]_control_set:` Quick selection for keyframing, visibility or picker creation.  
+`  - [NAME]_joint_set:` Instant selection of all module influences for skinning.  
+`  - [NAME]_deformer_set:` Easy acces to deformers in module for edition.  
 
 # Edit Tab
 <img width="292" height="682" alt="image" src="https://github.com/user-attachments/assets/7db2ea27-5ef7-4dcc-b6f2-bfab200d51b3" />
