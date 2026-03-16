@@ -28,8 +28,8 @@ _Reference: [Autodesk Documentation](https://help.autodesk.com/view/MAYAUL/2025/
 `C:\Users\[USER]\Documents\maya\202X\scripts`
 2. Run:
 ```
-import chisel_rigging as chisel
-chisel.launch()
+import chisel_rigging.launch as chisel
+chisel.run()
 ```
 
 # Try Chisel
