@@ -93,6 +93,11 @@ Ribbon Benchkmark:
 * Manual: 30+ minutes.
 * Chisel: 46 seconds.
 
+## ⏱️ Performance Benchmarks
+| Task | Manual Time | Chisel Time | Improvement |
+|  -   | -           | -           | -           |
+| Tail FK chain | ~3 minutes | 40 seconds | 4.5x Faster
+| Ribbon Setup | 30+ minutes | 46 seconds | 39x Faster
 
 # Feedback & Support
 Chisel is constantly evolving. If you find a bug, have a feature request, or just want to show what you've built:
