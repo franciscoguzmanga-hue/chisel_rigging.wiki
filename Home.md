@@ -4,10 +4,21 @@ As riggers, we all rely on auto-rigs to handle the heavy lifting. They are essen
 Chisel is designed to bridge that gap. It is a toolset built to accelerate the rigging workflow while remaining agnostic of the specific auto-rigging system you are using. Whether you need to add custom modules, dissect an existing rig, or diagnose structural issues for improvement, Chisel puts the "hidden" power of rigging logic directly into your hands.
 
 ## Core Philosophy
-If the auto-rig is a hammer that builds the frame, Chisel is the sculpting tool used for the refinement. Our core development is driven by two principles:
+If the auto-rig is a hammer that builds the frame, Chisel is the sculpting tool used for the refinement. Our core development is driven by three principles:
 
 * **Contextual Efficiency:** Keeping the most important and frequently used functions within immediate reach.
 * **Minimal Friction:** Executing complex, multi-step rigging actions with as few clicks as possible.
+* **Non-Destructive:** Only acts on selection to avoid accidents.
+
+## Features
+- Auto-rig agnostic.
+- **Surgery center:** rename deformers, find drivers or inputs, unlock nodes, etc.
+- **Smart filters:** Isolate or clean selection by object type.
+- **Helpers:** Visual aid for pivots, bend volumes or save pivots.
+- **Control Curve management:** Create, connect, edit or reset any control curve.
+- **Quick Setups:** create Proxy attributes, Rivets, Orbitals, Squash & Stretch and Ribbons with ease.
+- Fast workflow!
+- **_More._**
 
 # Quick start
 ## Requirements
@@ -31,6 +42,17 @@ _Reference: [Autodesk Documentation](https://help.autodesk.com/view/MAYAUL/2025/
 import chisel_rigging.launch as chisel
 chisel.run()
 ```
+
+# Core Interface
+<img width="1247" height="683" alt="image" src="https://github.com/user-attachments/assets/018f8882-1e37-4fc0-92a2-3331cc72a453" />
+
+|  |  |
+| - | - |
+| **Edit** | Utility belt for object creation, heararchy cleanup and alignment.
+| **Controls** | Control shapes management, mirroring, sizes, automated connections and offset on creation.
+| **Components** | Complex node-network generators (Ribbons, Rivets, Squash & Stretch).
+| **Surgery** | The diagnostic hub and forensic tools for debugging and auditing existing rigs.
+| **Filters (footer)** | Selection power-tools to isolate or filter out Joints, Locators, Meshes, Nurbs Curves or leaf nodes in hierarchy.
 
 # Try Chisel
 ## Example 01: Tail FK
@@ -71,13 +93,9 @@ Ribbon Benchkmark:
 * Manual: 30+ minutes.
 * Chisel: 46 seconds.
 
-# Core Interface
-<img width="1247" height="683" alt="image" src="https://github.com/user-attachments/assets/018f8882-1e37-4fc0-92a2-3331cc72a453" />
 
-|  |  |
-| - | - |
-| **Edit** | Utility belt for object creation, heararchy cleanup and alignment.
-| **Controls** | Control shapes management, mirroring, sizes, automated connections and offset on creation.
-| **Components** | Complex node-network generators (Ribbons, Rivets, Squash & Stretch).
-| **Surgery** | The diagnostic hub and forensic tools for debugging and auditing existing rigs.
-| **Filters (footer)** | Selection power-tools to isolate or filter out Joints, Locators, Meshes, Nurbs Curver or leaf nodes in hierarchy.
+# Feedback & Support
+Chisel is constantly evolving. If you find a bug, have a feature request, or just want to show what you've built:
+
+🟢 Report an Issue: [GitHub Issues](https://github.com/franciscoguzmanga-hue/chisel_rigging/issues/new/choose)  
+🟢 Documentation: Check the full [User Guide](https://github.com/franciscoguzmanga-hue/chisel_rigging/wiki/User-Guide) for more details.
